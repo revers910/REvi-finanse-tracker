@@ -37,7 +37,7 @@ nav button{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items
 nav button b{display:flex;flex:0 0 24px;width:24px;height:24px;align-items:center;justify-content:center;margin:0}nav button svg{display:block;width:24px;height:24px}
 nav button.on{color:var(--ac)}
 .seg{display:flex;gap:6px;margin-bottom:8px}.seg .chip{flex:1;text-align:center;padding:8px 4px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.g3 b{display:block;font-size:18px}.g3 .mu{font-size:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.g3>div{min-width:0}.g3 b{display:block;font-size:clamp(13px,4.3vw,18px);white-space:nowrap}.g3 .mu{font-size:12px}
 .chart{display:flex;align-items:flex-end;gap:2px;height:120px;margin-top:8px}
 .col{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;border-radius:3px;overflow:hidden;cursor:pointer}.col.one{flex:0 0 96px;margin:0 auto;border-radius:8px}.chart.big{height:170px;justify-content:center}.lab span[data-a]{cursor:pointer}.x.on{color:var(--ac)}.srow{display:flex;align-items:center;gap:14px;width:100%;padding:12px 0;border:0;background:none;color:var(--tx);font:inherit;text-align:left;cursor:pointer}.srow+.srow{border-top:1px solid var(--bd)}.sic{flex:0 0 28px;height:28px;display:grid;place-items:center;color:var(--ac)}.srow-h{display:flex;align-items:center;margin:0 0 12px;font-size:18px}.qb{width:22px;height:22px;margin-left:8px;border-radius:50%;border:1px solid var(--bd);background:transparent;color:var(--mu);font-family:inherit;font-size:13px;font-weight:700;line-height:20px;text-align:center;padding:0;vertical-align:middle;cursor:pointer}.qb.on{background:var(--ac);border-color:var(--ac);color:var(--on)}.hlp{font-size:14px;line-height:1.45}.hlp ul{margin:6px 0 0 18px;padding:0}.acts button.on{border-color:var(--ac);color:var(--ac)}
 .lab{display:flex;gap:2px;font-size:10px;color:var(--mu)}.lab span{flex:1;min-width:0;text-align:center;overflow:visible;white-space:nowrap}
@@ -50,7 +50,7 @@ nav button.on{color:var(--ac)}
 .mc{position:relative;border:1px solid var(--bd);border-radius:6px;overflow:hidden;background:var(--card);cursor:pointer;height:60px}.td{border:2px solid var(--ac)}
 .mc .dn{position:absolute;top:2px;left:4px;font-size:11px;color:var(--mu)}
 .mc .am{position:absolute;left:2px;right:3px;bottom:3px;font-size:11px;font-weight:700;text-align:right}
-.mc .ai{position:absolute;left:2px;right:3px;bottom:16px;font-size:10px;text-align:right;color:#17a673;font-weight:700}
+.mc .ai{position:absolute;left:2px;right:3px;bottom:16px;font-size:10px;text-align:right;color:color-mix(in srgb,#17a673 65%,var(--tx));font-weight:700}
 .mc.pl::after{content:'';position:absolute;right:4px;top:4px;width:6px;height:6px;border-radius:50%;background:var(--ac)}
 .wrow{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:center;width:100%;border:0;border-top:1px solid var(--bd);background:none;color:var(--tx);font:inherit;padding:10px 0;text-align:left;cursor:pointer}.wrow:first-child{border-top:0}
 .hbar{display:flex;height:14px;border-radius:5px;overflow:hidden;background:var(--bg)}.hbar i{display:block;height:100%}
@@ -61,6 +61,9 @@ nav button.on{color:var(--ac)}
 .cres{min-height:20px;font-size:13px;margin:-2px 0 6px;color:var(--mu)}.cres.err{color:#d4476b}
 .over i{background:#d4476b!important}
 .hd{font-size:13px;color:var(--mu);margin:12px 0 2px;display:flex;justify-content:space-between}.hd:first-child{margin-top:0}
+.seg.six .chip{flex:1 1 auto;font-size:13px;padding:8px 5px}
+.mt{display:grid;gap:4px;grid-template-columns:repeat(3,1fr)}.mtc{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border:1px solid var(--bd);border-radius:8px;color:var(--tx);padding:8px;min-height:72px;text-align:left}.mtc b{margin-top:auto;align-self:flex-end}.mtc.td{border:2px solid var(--ac)}.mtc .mu,.mc .dn{color:var(--tx);opacity:.75}
+label input[type=date]{margin-top:4px}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
 [hidden]{display:none!important}
 .sheet{position:fixed;left:0;right:0;bottom:calc(66px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--bd);box-shadow:0 -4px 16px #0003;padding:12px 14px;z-index:5;max-width:560px;margin:0 auto}
 </style>
